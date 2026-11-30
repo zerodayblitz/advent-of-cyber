@@ -1,22 +1,22 @@
-# 🛡️ TryHackMe - Advent of Cyber
+# Advent of Cyber
 
-My walkthroughs of all years of TryHackMe's Advent of Cyber as I master cybersecurity and enhance my technical abilities.
+My walkthroughs of every TryHackMe's [Advent of Cyber](https://tryhackme.com/adventofcyber26?vccr=1) room I've ever done.
 
-## 📊 Progress Tracker
+## Progress
 
-| Year | Rooms | Security Tools | Status |
-|------|---------|-----------------|--------|
-| 2019 | 0/24 |  | ⏳ Not Started
-| 2020 | 0/24 |  | ⏳ Not Started 
-| 2021 | 0/24 |  | ⏳ Not Started
-| 2022 | 0/24 |  | ⏳ Not Started
-| 2023 | 1/24 |  | 🔄 In Progress
-| 2024 | 0/24 |  | ⏳ Not Started
+| Year | Rooms | Security Tools
+|------|---------|-----------------
+| 2019 | 0/24 |  |
+| 2020 | 0/24 |  |
+| 2021 | 0/24 |  |
+| 2022 | 0/24 |  |
+| 2023 | 1/24 |  |
+| 2024 | 0/24 |  |
 | 2025 | 24/24 | Nmap, Splunk, XSS, John the Ripper, Windows Registry, and more | ✅ Completed
 
 **Total Progress**: 25/168 rooms (0.15%)
 
-## 📚 Key Concepts Learned
+## Concepts Learned
 
 ### Software Security
 - Input sanitization (XSS and IDOR prevention)
